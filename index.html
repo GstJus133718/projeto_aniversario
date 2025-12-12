@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Minha Gata</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <main>
+        <section id="inicio" class="hero-section">
+            <div class="heart-container">
+                <div class="heart"></div>
+                <p class="love-message">"Meu amor, essa foi a forma que eu encontrei de fazer o que eu sei e mostrar o que eu sinto! <br> Te amo demais!"</p>
+            </div>
+
+
+
+            <div class="photo-slider">
+                <img src="assets/images/img12.jpg" alt="Nós, foto 1" class="slider-img active">
+                <img src="assets/images/img14.jpg" alt="Nós, foto 2" class="slider-img">
+                <img src="assets/images/img3.jpg" alt="Nós, foto 3" class="slider-img">
+                <!-- Adicione mais fotos conforme desejar -->
+                <button class="prev-btn">❮</button>
+                <button class="next-btn">❯</button>
+            </div>
+        </section>
+
+        <section id="galeria" class="gallery-section">
+            <h2>💕 Nossas Memórias 💕</h2>
+            <div class="photo-grid">
+                <div class="gallery-item">
+                    <img src="assets/images/img18.jpeg"
+                        data-full="assets/images/img18.jpeg">
+                    <p>Nossa primeira foto!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img19.jpeg"
+                        data-full="assets/images/img19.jpeg">
+                    <p>Lanche Pré Maratona!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img17.jpg"
+                        data-full="assets/images/img17.jpg">
+                    <p>Nosso primeiro Domingo!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img20.jpeg"
+                        data-full="assets/images/img20.jpeg">
+                    <p>Minha melhor escolha!!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img21.jpeg"
+                        data-full="assets/images/img21.jpeg">
+                    <p>Minha melhor torcida!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img22.jpeg"
+                        data-full="assets/images/img22.jpeg">
+                    <p>Momento FELIZ KKK</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img23.jpg"
+                        data-full="assets/images/img23.jpg">
+                    <p>Pizzaria Pré Corrida</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img24.jpeg"
+                        data-full="assets/images/img24.jpeg">
+                    <p>Meu apoio!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img25.JPG"
+                        data-full="assets/images/img25.jpg">
+                    <p>Domingão no mato!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img26.JPG"
+                        data-full="assets/images/img26.jpg">
+                    <p>Primeira janta na NOSSA casa kk</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img27.jpeg"
+                        data-full="assets/images/img27.jpeg">
+                    <p>Minha incentivadora!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img28.JPG"
+                        data-full="assets/images/img29.jpg">
+                    <p>O dia que eu ensinei como que pesca KKK</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img2.JPG"
+                        data-full="assets/images/img2.jpg">
+                    <p>Nosso rolê no mato.  FOI DEMAIS!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img30.JPG"
+                        data-full="assets/images/img30.jpg">
+                    <p>Minha maior motivadora!!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img31.jpeg"
+                        data-full="assets/images/img31.jpeg">
+                    <p>Almoçinho dia de semana SZ</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img32.jpeg"
+                        data-full="assets/images/img32.jpeg">
+                    <p>Desencantando o Santomé KKKK</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img1.jpg"
+                        data-full="assets/images/img1.jpg">
+                    <p>Nossa primeira praia!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img33.jpeg"
+                        data-full="assets/images/img33.jpeg">
+                    <p>Felicidade comprando coisa pra nossa casa!!</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img34.jpeg"
+                        data-full="assets/images/img34.jpeg">
+                    <p>Riscando mais um restaurante da lista kkk</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/img12.jpg"
+                        data-full="assets/images/img12.jpg">
+                    <p>Treinando pro casamento SZ KKK</p>
+                </div>
+                <!-- Adicione mais itens de galeria -->
+            </div>
+
+            <!-- Lightbox (inicialmente oculto) -->
+            <div id="lightbox" class="lightbox">
+                <span class="close-btn">&times;</span>
+                <img class="lightbox-content" id="lightbox-img">
+                <div id="lightbox-caption"></div>
+            </div>
+        </section>
+
+        <section id="historia" class="history-section">
+            <h2>💖 Nossa Jornada Juntos 💖</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>21/04/2025 - O rolé mais aleatório KKKKK </h3>
+                    <p>Tudo começou com um rolê aleatório onde demos o melhor beijo das nossas vidas! 🥰</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>18/05/2025 - "Amigos" catando pinhão</h3>
+                    <p>Primeiro contato com tua família, e fui recebido bem demais! Me apaixonei nessa gatinha SZ</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>12/06/2025 - O "Sim"</h3>
+                    <p>O dia em que oficializamos nosso amor e prometemos construir um futuro juntos. ✨</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>12/07/2025 - Um mês da gente!</h3>
+                    <p>Comemorando nosso primeiro mês em um lugar Feliz! <br> FELIZ BURGUER</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>12/08/2025 - Segundo mês da gente!</h3>
+                    <p>Comemorando da nossa forma KKK comendo</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>12/09/2025 - Terceiro mês da gente!</h3>
+                    <p>Correndo no lago e finalizando com nosso choppzinho!</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>12/10/2025 - Quarto mês da gente!</h3>
+                    <p>Almoço na casa da sogra!</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>12/11/2025 - Quinto mês da gente!</h3>
+                    <p>Íamos comemorar na praia, mas infelizmente...</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>12/12/2025 - Sexto mês da gente!</h3>
+                    <p>Comemorando nossa último aniversário de 2025. AMO VOCÊ!!</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Em breve....</h3>
+                    <p>Esperando ansiosamente os próximos capítulos das nossas vidas!</p>
+                </div>
+                <!-- Adicione mais marcos importantes -->
+            </div>
+        </section>
+
+        <section id="countdown-music-section">
+            <!-- Music Player (existente) -->
+            <div class="music-player">
+                <h3>Nossa Música 🎵</h3>
+                <audio id="background-music" src="assets/songs/music.weba" autoplay loop></audio>
+                <button id="play-pause-btn">Pause ⏸️</button>
+            </div>
+
+            <!-- Novo contador de tempo decorrido desde uma data específica -->
+            <div class="elapsed-time-since-start-container">
+                <h3>Nossa jornada em números: ❤️</h3>
+                <p id="elapsed-time-since-start"></p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Feito com todo meu amor para você, minha princesa ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
